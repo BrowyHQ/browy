@@ -73,7 +73,7 @@
   "dependencies": {
     "@github/copilot": "1.0.112",
     "@github/copilot-sdk": "1.0.34",
-    "playwright-core": "^1.64.0",
+    "playwright-core": "^1.65.1",
     "ws": "^8.22.0"
   }
 }
