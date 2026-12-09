@@ -63,11 +63,11 @@
   "license": "Apache-2.0",
   "devDependencies": {
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.11",
     "@types/ws": "^8.18.2",
     "cross-env": "^10.1.0",
     "esbuild": "^0.28.2",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "typescript": "^7.0.2"
   },
   "dependencies": {
